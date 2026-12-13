@@ -46,13 +46,31 @@ hide:
 
     ---
 
-    RetroForge runs from an SD card and does not touch your Android install. Take the card out and the device is exactly as it was.
+    RetroForge runs from an SD card and does not touch your Android install. Take the card out and the device is exactly as it was. Install to internal storage later if you want to.
 
 -   :lucide-zap:{ .lg .middle } __Tuned for the hardware__
 
     ---
 
     A unified mainline-based kernel, our own Mesa/Turnip build and per-board profiles for controls, display, audio and power.
+
+-   :lucide-download-cloud:{ .lg .middle } __Emulators on demand__
+
+    ---
+
+    Twenty systems, from Game Boy to Switch. Each emulator is downloaded when you want it and updated on its own, so the system image stays small.
+
+-   :lucide-battery-charging:{ .lg .middle } __A real handheld__
+
+    ---
+
+    Suspend and wake (on the lid where there is one), brightness, fan curve, charge LEDs, gamepad and panel calibration, themes, Wi-Fi, Bluetooth and Tailscale.
+
+-   :lucide-monitor-play:{ .lg .middle } __PC games and streaming__
+
+    ---
+
+    Steam, GOG and Epic games through Proton, Xbox Cloud Gaming, Moonlight, PlayStation Remote Play, and Play Together for local multiplayer over the network.
 
 -   :lucide-git-branch:{ .lg .middle } __Open source__
 

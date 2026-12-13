@@ -20,3 +20,19 @@ description: Frequently asked questions about RetroForge.
 ??? question "Does it run Android apps?"
 
     No. RetroForge is a focused retro emulation system. It has no Android container.
+
+??? question "Can it play PC games?"
+
+    Yes. Valve's arm64 Steam client runs on the device, with Proton for Windows games, and GOG and Epic libraries install through the same Proton. Not every game runs on Arm. See [PC games and streaming](pc-games.md).
+
+??? question "Does RetroForge collect any data?"
+
+    Only if you agree. A small anonymous report per boot containing, the device, its chip, the RetroForge release and the update channel. It tells the project which devices are in use and how fast an update rolls out. First boot asks, and **Settings › Developer › Usage data** turns it off at any time. Nothing is sent before you have seen that question. All data can be viewed at at [RetroForge Insights](https://insights.retroforge.org).
+
+??? question "Can I go back to the SD card after installing to internal storage?"
+
+    Yes. Once RetroForge is on internal storage, Linux mode boots it rather than the card. Use OpenABL's **force external** option to boot the card again.
+
+??? question "How do I reset RetroForge?"
+
+    **Settings › General › Internal storage** has a factory reset. A soft reset keeps your ROMs, BIOS files, saves and states.

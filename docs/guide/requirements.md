@@ -25,4 +25,4 @@ RetroForge does not ship a bootloader. On a stock Android bootloader, a RetroFor
 
 ## An SD card
 
-A spare SD card to hold RetroForge. Everything on it is erased when the image is written, so back up anything you want to keep.
+A spare SD card of **16 GB or more** to hold RetroForge, or **64 GB or more** for a real ROM collection. Everything on it is erased when the image is written, so back up anything you want to keep. On first boot the home partition grows to fill the card.

@@ -5,7 +5,7 @@ description: Acknowledgements and licensing for RetroForge.
 
 # About
 
-RetroForge is an immutable, A/B-updatable aarch64 Linux distribution for Qualcomm Snapdragon handhelds, built on SteamOS 3 "Holo" packages and focused entirely on retro emulation.
+RetroForge is an immutable, A/B-updatable aarch64 Linux distribution for Qualcomm Snapdragon handhelds, built on Valve's Steam Frame aarch64 Arch Linux port and focused on retro emulation.
 
 ## Acknowledgements
 
@@ -23,11 +23,14 @@ RetroForge stands on the work of others.
 **[OpenABL](https://github.com/OpenHandheldCollective/OpenABL/)**
 :   OpenABL is the foundation everything here stands on. These handhelds ship an Android bootloader that will not load an ordinary Linux boot flow, and solving that gates every other problem.
 
+**[Arqulation](https://github.com/Arqulation)**
+:   Magnominus's arqGBA, arqSNES, arqN64 and arqGEN, the standalone emulators that run RetroForge's Game Boy, SNES, N64 and Mega Drive games.
+
 **And more**
-:   Batocera and Armada. Valve and Collabora, whose aarch64 Arch port RetroForge builds on, and the Mesa, gamescope, InputPlumber and RAUC projects.
+:   Batocera and Armada. Valve and Collabora, whose aarch64 Arch port RetroForge builds on and whose arm64 Steam client and FEX tool it runs. The Mesa, gamescope, InputPlumber, OpenGamepadUI, RAUC, FEX, Proton-CachyOS, Sunshine, Moonlight and PortMaster projects, and the authors of every emulator in the catalogue.
 
 ## Licence
 
-RetroForge's own code is **GPL-2.0-or-later**. Third-party material keeps its own licence: kernel patches are GPL-2.0-only and GRUB patches GPL-3.0-or-later.
+RetroForge's own code is **GPL-2.0-or-later**. Third-party material keeps its own licence: kernel patches are GPL-2.0-only, and each package patch carries the licence of the project it patches.
 
 Proprietary Qualcomm firmware is never committed to RetroForge's source. It is fetched from pinned, checksummed sources at build time.

@@ -32,11 +32,24 @@ Use any image writer that accepts `.img.gz` files, such as [balenaEtcher](https:
 ## 3. Boot it
 
 1. Power the device off and insert the SD card.
-2. Power it on. OpenABL finds RetroForge on the SD card and offers it alongside Android.
-3. Choose RetroForge. The first boot takes a little longer while the system sets itself up for your device.
+2. Power it on and put OpenABL in Linux mode. OpenABL finds RetroForge on the SD card.
+    - Set your handheld in OpenABL's **Device model** setting, once per device. It decides which device tree RetroForge boots with.
+3. The first boot takes a little longer while the system sets itself up for your device and grows the home partition to fill the card. First boot then walks you through a short setup.
+
+!!! tip "Another Linux on internal storage?"
+
+    If the device already has a Linux system installed internally (ROCKNIX, say), it keeps winning the boot until you tell OpenABL to boot from the card.
 
 To go back to Android, power off, remove the SD card, and power on. Android is untouched.
 
 ## Installing to internal storage
 
-You can install RetroForge from an SD card to internal storage, alongside Android, from **Settings › General › Internal storage**. This keeps Android bootable but **erases Android's user data** (apps, saves and photos), it is entirely optional and you choose how much space Android keeps before anything is written.
+You can install RetroForge from an SD card to internal storage, alongside Android, from **Settings › General › Internal storage**. It is entirely optional.
+
+- Android stays bootable, but **its user data is erased** (apps, saves and photos) and it starts factory-reset. You choose how much space Android keeps before anything is written.
+- Connect to Wi-Fi first: the installer downloads the latest release from your update channel. Your Wi-Fi networks come across with it.
+- The new install starts with an empty home. Games and saves on the card do not come across.
+- Nothing is written until you confirm with a random button sequence on screen. Select aborts.
+- When it is done, power off and remove the card. From then on the device boots RetroForge from internal storage, and the free card slot can hold [more ROMs](emulators.md#good-to-know).
+
+OpenABL's **force external** option boots the card again.

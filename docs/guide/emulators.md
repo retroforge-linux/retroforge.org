@@ -7,6 +7,8 @@ description: Which emulator runs each system, where its games go, and which BIOS
 
 Which emulator runs each system, where to put its games, and which BIOS or firmware files it needs.
 
+Emulators are installed on demand from **Main menu › Apps**. Each one is downloaded, checked, and kept in your home, so it can be updated or rolled back on its own without a system update.
+
 <div class="grid cards" markdown>
 
 -   :lucide-folder-open:{ .lg .middle } __`~/roms/<system>/`__
@@ -29,23 +31,25 @@ In the tables below, a BIOS is:
 - **Optional** if games run on a built-in replacement without it.
 - **None** if the emulator needs nothing.
 
-## RetroArch
+## Arqulation
 
-Libretro cores, installed with RetroArch.
+The Arqulation standalone emulators by Magnominus: fast, lightweight frontends built for these handhelds, each around its own core.
 
-| System | ROM folder | File types | BIOS in `~/bios` |
-|---|---|---|---|
-| Game Boy<br><small>armGBA core</small> | `~/roms/gb`{ style="white-space: nowrap" } | `gb` `zip` `7z` | Optional<br>`gb_bios.bin` |
-| Game Boy Color<br><small>armGBA core</small> | `~/roms/gbc`{ style="white-space: nowrap" } | `gbc` `gb` `zip` `7z` | Optional<br>`gbc_bios.bin` |
-| Game Boy Advance<br><small>armGBA core</small> | `~/roms/gba`{ style="white-space: nowrap" } | `gba` `zip` `7z` | Optional<br>`gba_bios.bin` |
-| Super Nintendo<br><small>Snes9x core</small> | `~/roms/snes`{ style="white-space: nowrap" } | `sfc` `smc` `zip` | None |
-| Nintendo 64<br><small>armN64 core (HLE)</small> | `~/roms/n64`{ style="white-space: nowrap" } | `z64` `n64` `v64` `zip` `7z` | None[^n64] |
-| Mega Drive<br><small>Genesis Plus GX core</small> | `~/roms/md`{ style="white-space: nowrap" } | `md` `gen` `bin` `zip` | None |
-| Mega CD<br><small>Genesis Plus GX core</small> | `~/roms/segacd`{ style="white-space: nowrap" } | `chd` `cue` | **Required**<br>`bios_CD_U.bin`, `bios_CD_E.bin` or `bios_CD_J.bin` |
+| System | Emulator | ROM folder | File types | BIOS in `~/bios` |
+|---|---|---|---|---|
+| Game Boy | arqGBA | `~/roms/gb`{ style="white-space: nowrap" } | `gb` `zip` `7z` | Optional<br>`gb_bios.bin` |
+| Game Boy Color | arqGBA | `~/roms/gbc`{ style="white-space: nowrap" } | `gbc` `gb` `zip` `7z` | Optional<br>`gbc_bios.bin` |
+| Game Boy Advance | arqGBA | `~/roms/gba`{ style="white-space: nowrap" } | `gba` `zip` `7z` | Optional<br>`gba_bios.bin` |
+| Super Nintendo | arqSNES | `~/roms/snes`{ style="white-space: nowrap" } | `sfc` `smc` `zip` | None |
+| Nintendo 64 | arqN64 | `~/roms/n64`{ style="white-space: nowrap" } | `z64` `n64` `v64` `zip` `7z` | None[^n64] |
+| Mega Drive | arqGEN | `~/roms/md`{ style="white-space: nowrap" } | `md` `gen` `bin` `zip` | None |
+| Mega CD | arqGEN | `~/roms/segacd`{ style="white-space: nowrap" } | `chd` `cue` | **Required**<br>`bios_CD_U.bin`, `bios_CD_E.bin` or `bios_CD_J.bin` |
 
-[^n64]: armN64 writes its own `armN64/` cache folder into `~/bios`. Leave it there.
+[^n64]: arqN64 writes its own `arqN64/` cache folder into `~/bios`. Leave it there.
 
-For Mega CD, any one region is enough. The launcher refuses the game when none is present.
+**Game Boy family.** arqGBA has its own open-source BIOS and boot ROMs built in. Nintendo's are used only if you pick them in the emulator's BIOS option.
+
+**Mega CD.** Any one region is enough. The launcher refuses the game when none is present.
 
 ## Microsoft
 
@@ -64,10 +68,18 @@ For Mega CD, any one region is enough. The launcher refuses the game when none i
 | GameCube | Dolphin | `~/roms/gc`{ style="white-space: nowrap" } | `iso` `gcm` `gcz` `rvz` `ciso` `wia` | None |
 | Wii | Dolphin | `~/roms/wii`{ style="white-space: nowrap" } | `iso` `wbfs` `rvz` `gcz` `ciso` `wia` | None |
 | Wii U | Cemu | `~/roms/wiiu`{ style="white-space: nowrap" } | `wua` `wud` `wux` `rpx` | For `.wud` / `.wux` only<br>`keys.txt` |
+| Switch | Eden | `~/roms/switch`{ style="white-space: nowrap" } | `xci` `nsp` `nca` `nso` `nro` `nsz` `xcz` `nup` | **Required**<br>`switch/keys/prod.keys` |
 
 **Nintendo DS.** Games run on the built-in FreeBIOS without the BIOS files. You need real dumps only to boot the DS menu from Open.
 
 **Nintendo 3DS.** Only decrypted games work. A `.cia` has to be installed in Azahar first.
+
+**Switch.**
+
+- Put `prod.keys` (and `title.keys`, if you have it) in `~/bios/switch/keys/`. Without `prod.keys` the launcher stops the game before Eden starts.
+- Updates go in `~/roms/switch/update` and DLC in `~/roms/switch/dlc`. Eden picks them up from there, and they stay out of the library.
+- Firmware is optional. Install it once from Eden's own window (**Tools › Install Firmware**). It lands in `~/bios/switch/nand`.
+- Saves go to `~/saves/switch` like every other system. Eden has no save states.
 
 **Wii U.** `keys.txt` holds disc keys and is needed only for `.wud` and `.wux` dumps. A `.wua`, which holds the game, its update and DLC in one file, needs nothing.
 
@@ -75,7 +87,10 @@ For Mega CD, any one region is enough. The launcher refuses the game when none i
 
 | System | Emulator | ROM folder | File types | BIOS in `~/bios` |
 |---|---|---|---|---|
+| Saturn | Ymir | `~/roms/saturn`{ style="white-space: nowrap" } | `chd` `cue` `ccd` `mds` `iso` | **Required**<br>a Saturn BIOS (IPL) image |
 | Dreamcast | Flycast | `~/roms/dc`{ style="white-space: nowrap" } | `chd` `gdi` `cdi` `cue` | Optional<br>`dc_boot.bin` |
+
+**Saturn.** Any file name works: Ymir finds the BIOS in `~/bios` by its contents. Without one, Ymir opens its own welcome screen, which says what it is missing. Ymir has no RetroAchievements support.
 
 **Dreamcast.** Most games boot on Flycast's built-in BIOS. Naomi BIOS zips go in `~/bios` too.
 
@@ -108,3 +123,7 @@ PortMaster installs each port as a launch script in `~/roms/ports`. Its own app 
 ## Good to know
 
 **Copying files over the network.** `roms`, `bios`, `saves` and `states` are shared over Samba, so you can copy games and BIOS files from another computer. A soft factory reset keeps all four.
+
+**ROMs on an SD card.** Once RetroForge is [installed to internal storage](installation.md#installing-to-internal-storage), the free card slot is a second library. Put games in `roms/<system>/` at the root of the card, with the same folder names as `~/roms`. ext4, exFAT and FAT32 cards work, and **Settings › Disks › Format SD Card** prepares one for you. Its games appear a few seconds after the card goes in. A game on both shows twice, the card's copy marked "(SD card)". Ports do not run from a card.
+
+**RetroAchievements.** Sign in once and every emulator that supports it uses the same account, hardcore mode included.

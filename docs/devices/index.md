@@ -7,17 +7,18 @@ description: Handhelds RetroForge's hardware layer supports.
 
 One image serves every device below. The running system identifies the board and configures itself.
 
-## Snapdragon 8 Elite (SM8750)
+## Snapdragon 8 Elite
 
 - AYN Odin 3
+- AYN Odin 3 Portal
 - KONKR Pocket FIT Elite
 
-## Snapdragon 8 Gen 3 (SM8650)
+## Snapdragon 8 Gen 3
 
 - AYANEO Pocket S2
 - KONKR Pocket FIT
 
-## Snapdragon 8 Gen 2 (SM8550)
+## Snapdragon 8 Gen 2
 
 - AYANEO Pocket ACE
 - AYANEO Pocket DMG
@@ -25,6 +26,7 @@ One image serves every device below. The running system identifies the board and
 - AYANEO Pocket EVO
 - AYANEO Pocket S 1K
 - AYANEO Pocket S 2K
+- AYANEO Pocket S Mini
 - AYN Odin 2
 - AYN Odin 2 Mini
 - AYN Odin 2 Portal
@@ -32,8 +34,14 @@ One image serves every device below. The running system identifies the board and
 - Retroid Pocket 6
 - Retroid Pocket Nova
 
-## Snapdragon 865 (SM8250)
+## Dragonwing Q7790
 
+- Retroid Pocket Duo
+- Retroid Pocket Duo Lite Plus
+
+## Snapdragon 865
+
+- AYANEO Pocket MICRO 2
 - AYN Thor Lite
 - MANGMI Air Y Pro
 - MANGMI Pocket Max
@@ -41,15 +49,16 @@ One image serves every device below. The running system identifies the board and
 - Retroid Pocket Flip 2
 - Retroid Pocket Mini / Mini V2
 
-## Snapdragon 662 (SM6115)
+## Snapdragon 662
 
 - MANGMI Air X
 - MANGMI Air Y
 
-## Snapdragon 4 Gen 2 (SM4450)
+## Snapdragon 4 Gen 2
 
 - Anbernic RG 55G1
 - Retroid Pocket Classic
+- Retroid Pocket Classic 6
 
 ## Is my device missing?
 

@@ -21,6 +21,10 @@ RetroForge turns a Snapdragon handheld from AYANEO, AYN, Retroid, KONKR, MANGMI 
 
     Which emulator runs each system, and where games and BIOS files go.
 
+-   :lucide-monitor-play: __[PC games and streaming](pc-games.md)__
+
+    Steam, GOG, Epic, Xbox Cloud Gaming, Moonlight, Remote Play and Play Together.
+
 -   :lucide-keyboard: __[Hotkeys](hotkeys.md)__
 
     Hold Guide for save states, fast-forward and quitting.
