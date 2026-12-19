@@ -7,7 +7,7 @@ description: Which emulator runs each system, where its games go, and which BIOS
 
 Which emulator runs each system, where to put its games, and which BIOS or firmware files it needs.
 
-Emulators are installed on demand from **Main menu › Apps**. Each one is downloaded, checked, and kept in your home, so it can be updated or rolled back on its own without a system update.
+Emulators are installed on demand from **Main menu › Apps**. Each one is downloaded, checked, and kept in your home, so it can be updated or rolled back on its own without a system update. Deleting an emulator asks step by step whether to remove the emulator, its settings and its data, and **Left over** lists files from emulators you have deleted or that have left the catalogue, so you can clean them up.
 
 <div class="grid cards" markdown>
 
@@ -40,6 +40,7 @@ The Arqulation standalone emulators by Magnominus: fast, lightweight frontends b
 | Game Boy | arqGBA | `~/roms/gb`{ style="white-space: nowrap" } | `gb` `zip` `7z` | Optional<br>`gb_bios.bin` |
 | Game Boy Color | arqGBA | `~/roms/gbc`{ style="white-space: nowrap" } | `gbc` `gb` `zip` `7z` | Optional<br>`gbc_bios.bin` |
 | Game Boy Advance | arqGBA | `~/roms/gba`{ style="white-space: nowrap" } | `gba` `zip` `7z` | Optional<br>`gba_bios.bin` |
+| NES | arqNES | `~/roms/nes`{ style="white-space: nowrap" } | `nes` `unf` `unif` `zip` `7z` | None |
 | Super Nintendo | arqSNES | `~/roms/snes`{ style="white-space: nowrap" } | `sfc` `smc` `zip` | None |
 | Nintendo 64 | arqN64 | `~/roms/n64`{ style="white-space: nowrap" } | `z64` `n64` `v64` `zip` `7z` | None[^n64] |
 | Mega Drive | arqGEN | `~/roms/md`{ style="white-space: nowrap" } | `md` `gen` `bin` `zip` | None |

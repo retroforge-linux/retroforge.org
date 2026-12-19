@@ -5,7 +5,7 @@ description: The data a new handheld needs to boot RetroForge.
 
 # Adding a board
 
-A new board takes three pieces of data, all discovered automatically by the build:
+A new board takes three pieces of data:
 
 1. **A device tree** under `kernel/dts/qcom/`.
 2. **A device profile** under `rootfs/overlay/usr/lib/retroforge/devices/`, plus its `model` case in `device-env` and its row in `boot/boards.map`.

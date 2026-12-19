@@ -49,6 +49,10 @@ One image serves every device below. The running system identifies the board and
 - Retroid Pocket Flip 2
 - Retroid Pocket Mini / Mini V2
 
+## Snapdragon 845
+
+- AYN Odin
+
 ## Snapdragon 662
 
 - MANGMI Air X
@@ -56,6 +60,7 @@ One image serves every device below. The running system identifies the board and
 
 ## Snapdragon 4 Gen 2
 
+- Anbernic RG 47G1
 - Anbernic RG 55G1
 - Retroid Pocket Classic
 - Retroid Pocket Classic 6

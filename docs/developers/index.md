@@ -5,12 +5,12 @@ description: How RetroForge is put together.
 
 # Developers
 
-RetroForge is an immutable, A/B-updatable aarch64 Linux distribution for Qualcomm mobile silicon: **SM4450, SM6115, SM7750, SM8250, SM8550, SM8650 and SM8750**. It is built on Valve's Steam Frame ("deckard") aarch64 Arch Linux port, pinned to a snapshot.
+RetroForge is an immutable, A/B-updatable aarch64 Linux distribution for Qualcomm mobile silicon: **SDM845, SM4450, SM6115, SM7750, SM8250, SM8550, SM8650 and SM8750**. It is built on Valve's Steam Frame ("deckard") aarch64 Arch Linux port, pinned to a snapshot.
 
 - The root is **read-only**, bootstrapped from a locked package closure into a sealed, zstd-compressed Btrfs image. `/etc` is an overlay on the per-slot `/var`, and `/home` is shared.
 - Updates are signed **RAUC bundles** installed to the inactive slot and published to `ota.retroforge.org`.
 - The build is **unified**: one image for every supported SoC, and one mainline-based kernel carrying the union of drivers and device trees.
-- Valve's arm64 Steam client, Proton and Steam's FEX tool run on it. There is no Android container.
+- Steam games run through Proton and Steam's FEX tool in Steam Linux Runtime 4 arm64, installed and launched by `steamcli` without the Steam client. There is no Android container.
 
 ## Boot flow
 

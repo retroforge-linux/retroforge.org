@@ -53,7 +53,7 @@ Where an emulator differs from the usual layout, the table says how.
 
 | Emulator | ++"Guide"+"L1"++ | ++"Guide"+"R1"++ | ++"Guide"+"R2"++ | ++"Guide"+"Start"++ |
 |---|---|---|---|---|
-| **arqGBA · arqSNES · arqN64 · arqGEN**<br><small>GB · GBC · GBA · SNES · N64 · MD · Mega CD</small> | Load state<br><small>current slot</small> | Save state<br><small>current slot</small> | Fast-forward<br><small>while held</small> | Quit<br><small>press twice</small> |
+| **arqGBA · arqNES · arqSNES · arqN64 · arqGEN**<br><small>GB · GBC · GBA · NES · SNES · N64 · MD · Mega CD</small> | Load state<br><small>current slot</small> | Save state<br><small>current slot</small> | Fast-forward<br><small>while held</small> | Quit<br><small>press twice</small> |
 | **DSperate**<br><small>Nintendo DS</small> | Load state | Save state | Fast-forward<br><small>while held</small> | Quit<br><small>battery save written</small> |
 | **Azahar**<br><small>Nintendo 3DS</small> | Quick load | Quick save | Turbo<br><small>toggle</small> | Exit |
 | **DuckStation**<br><small>PlayStation</small> | Quick load<br><small>slot 1</small> | Quick save<br><small>slot 1</small> | Fast-forward<br><small>while held</small> | Power off<br><small>resume state and memory cards written</small> |
@@ -74,7 +74,7 @@ PortMaster has no hotkey layer: each port uses the plain pad and its own control
 
 | Emulator | Press | Does |
 |---|---|---|
-| arqGBA · arqSNES · arqN64 · arqGEN | ++"Guide"+"Select"++ | The emulator's own menu |
+| arqGBA · arqNES · arqSNES · arqN64 · arqGEN | ++"Guide"+"Select"++ | The emulator's own menu |
 | PlayStation Remote Play | ++"Guide"+"Y"++ | The console's PS button |
 
 ### Extras for the dual-screen emulators
@@ -91,6 +91,8 @@ PortMaster has no hotkey layer: each port uses the plain pad and its own control
 ## Good to know
 
 **The emulator's own menu.** In DuckStation, ARMSX2, PPSSPP and Flycast, ++"Select"+"Start"++ still opens the emulator's own menu, with no Guide involved. The Arqulation emulators open theirs on ++"Guide"+"Select"++, so a game's own Select + Start stays the game's. DSperate's pause menu is on ++"Guide"+"Select"++ too.
+
+**Button letters.** These tables name the buttons by their Xbox position: A is the bottom face button, X the left one. On devices with Nintendo-style printed letters, such as the AYN Thor and Odin 2, RetroForge's on-screen button prompts follow the letters printed on your device.
 
 **Eden has no save states.** Switch games save the way they do on the console, to `~/saves/switch`.
 

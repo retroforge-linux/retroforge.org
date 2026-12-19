@@ -16,7 +16,7 @@ Everything goes through the top-level `Makefile`, which wires the per-stage scri
 ```sh
 make help      # every target and knob
 make sdcard       # full image -> out/images/sdcard.img.gz
-make kernel       # vmlinuz.efi + dtbs + modules
+make kernel       # vmlinuz (Image.gz) + dtbs + modules
 make overlay      # the from-source packages in packages/ -> a local pacman repo
 make bundle       # a RAUC update bundle (PKIDIR= to sign for real)
 make test         # offline suites: no build, no container, no root, no device

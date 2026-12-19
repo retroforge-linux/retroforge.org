@@ -34,7 +34,7 @@ hide:
 
     ---
 
-    A single image serves Snapdragon 4 Gen 2 through 8 Elite handhelds. The running system recognises the board and configures itself.
+    A single image serves Snapdragon handhelds from the 845 and 4 Gen 2 through to the 8 Elite. The running system recognises the board and configures itself.
 
 -   :lucide-shield-check:{ .lg .middle } __Immutable, with A/B updates__
 
@@ -58,7 +58,7 @@ hide:
 
     ---
 
-    Twenty systems, from Game Boy to Switch. Each emulator is downloaded when you want it and updated on its own, so the system image stays small.
+    Over twenty systems, from Game Boy to Switch. Each emulator is downloaded when you want it and updated on its own, so the system image stays small.
 
 -   :lucide-battery-charging:{ .lg .middle } __A real handheld__
 

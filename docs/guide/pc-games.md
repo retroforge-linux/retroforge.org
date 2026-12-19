@@ -15,7 +15,7 @@ RetroForge is built for emulation, but it plays more than ROMs. PC games and str
 
     ---
 
-    Valve's own arm64 Steam client runs on the device. Windows games run through Proton (arm64 builds of Proton-CachyOS) and x86 Linux games through Steam's FEX tool.
+    Your Steam library, installed, updated and launched without the Steam client running. Windows games run through Proton (arm64 builds of Proton-CachyOS), x86 Linux games through Steam's FEX tool, and Steam Cloud saves sync around each game.
 
 -   :lucide-store:{ .lg .middle } __GOG and Epic__
 
@@ -31,7 +31,11 @@ RetroForge is built for emulation, but it plays more than ROMs. PC games and str
 
 </div>
 
-**Signing in to GOG and Epic happens on your phone.** The device shows a QR code that opens the store's own sign-in page, so RetroForge never sees your password.
+**Signing in happens on your phone.** Sign in to Steam, GOG and Epic from **Settings › Stores**. The device shows a QR code that opens the store's own sign-in, so RetroForge never sees your password.
+
+**Steam without the client.** Steam games install the build Steam itself would pick, and start straight from the library with no Steam client in the background. Steam games update in the background and stop for a game you start. Valve's full client still opens when you need its own interface. A game's **Build** setting switches between its Windows and Linux builds where it has both.
+
+**Downloads.** **Main menu › Downloads** shows what is installing and waiting, with pause, resume and cancel, Steam's background updates with **Update now** and **Stop**, and what has finished.
 
 !!! note "Not every PC game runs"
 
@@ -44,6 +48,7 @@ The library's **Apps** tab holds the streaming apps and tools, so they stay out 
 | App | Does |
 |---|---|
 | **Moonlight** | Streams games from a PC running Sunshine. |
+| **Steam Link** | Streams games from a PC running Steam. Install it from **Main menu › Apps**, and it opens from **Main menu › Steam Link**. |
 | **PlayStation Remote Play** | Streams from your PS4 or PS5 with chiaki-ng. ++"Guide"+"Y"++ is the console's PS button. |
 | **TV Commander** | A two-pane file manager, for moving games and files around on the device. |
 
