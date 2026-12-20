@@ -11,8 +11,6 @@ hide:
 
 ![RetroForge logo](assets/logo.svg){ .rf-hero__logo }
 
-<span class="rf-pill">Under development</span>
-
 # Forging the ultimate <span class="rf-mint">retro emulation</span> experience
 
 <p class="rf-hero__lead">A lightweight Linux distribution built from the silicon up for retro gaming on Qualcomm Snapdragon handhelds. Boot straight into a gamepad UI, pick a system, pick a game, play.</p>

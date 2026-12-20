@@ -35,6 +35,8 @@ RetroForge is built for emulation, but it plays more than ROMs. PC games and str
 
 **Steam without the client.** Steam games install the build Steam itself would pick, and start straight from the library with no Steam client in the background. Steam games update in the background and stop for a game you start. Valve's full client still opens when you need its own interface. A game's **Build** setting switches between its Windows and Linux builds where it has both.
 
+**Controllers.** RetroForge presents your handheld's controls to games as a DualSense Edge, so games show PlayStation button prompts. On boards with a motion sensor, games that support DualSense motion controls can use it. If a Steam or store game works better with an Xbox controller, change it in the game's **Game settings › Controller**.
+
 **Downloads.** **Main menu › Downloads** shows what is installing and waiting, with pause, resume and cancel, Steam's background updates with **Update now** and **Stop**, and what has finished.
 
 !!! note "Not every PC game runs"
