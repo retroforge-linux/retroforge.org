@@ -24,7 +24,7 @@ RetroForge stands on the work of others.
 :   OpenABL is the foundation everything here stands on. These handhelds ship an Android bootloader that will not load an ordinary Linux boot flow, and solving that gates every other problem.
 
 **[Arqulation](https://github.com/Arqulation)**
-:   Magnominus's arqGBA, arqNES, arqSNES, arqN64 and arqGEN, the standalone emulators that run RetroForge's Game Boy, NES, SNES, N64 and Mega Drive games.
+:   Magnominus's arqGBA, arqNES, arqSNES, arqN64 and arqGEN, the standalone emulators that run RetroForge's Game Boy, NES, SNES, N64 and Sega games up to the Mega CD and 32X.
 
 **And more**
 :   Batocera and Armada. Valve and Collabora, whose aarch64 Arch port RetroForge builds on and whose arm64 Steam client and FEX tool it runs. The Mesa, gamescope, InputPlumber, OpenGamepadUI, RAUC, FEX, Proton-CachyOS, Sunshine, Moonlight and PortMaster projects, and the authors of every emulator in the catalogue.

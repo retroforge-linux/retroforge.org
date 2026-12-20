@@ -53,7 +53,7 @@ Where an emulator differs from the usual layout, the table says how.
 
 | Emulator | ++"Guide"+"L1"++ | ++"Guide"+"R1"++ | ++"Guide"+"R2"++ | ++"Guide"+"Start"++ |
 |---|---|---|---|---|
-| **arqGBA · arqNES · arqSNES · arqN64 · arqGEN**<br><small>GB · GBC · GBA · NES · SNES · N64 · MD · Mega CD</small> | Load state<br><small>current slot</small> | Save state<br><small>current slot</small> | Fast-forward<br><small>while held</small> | Quit<br><small>press twice</small> |
+| **arqGBA · arqNES · arqSNES · arqN64 · arqGEN**<br><small>GB · GBC · GBA · NES · SNES · N64 · Sega 8 and 16-bit · 32X · Mega CD</small> | Load state<br><small>current slot</small> | Save state<br><small>current slot</small> | Fast-forward<br><small>while held</small> | Quit<br><small>press twice</small> |
 | **DSperate**<br><small>Nintendo DS</small> | Load state | Save state | Fast-forward<br><small>while held</small> | Quit<br><small>battery save written</small> |
 | **Azahar**<br><small>Nintendo 3DS</small> | Quick load | Quick save | Turbo<br><small>toggle</small> | Exit |
 | **DuckStation**<br><small>PlayStation</small> | Quick load<br><small>slot 1</small> | Quick save<br><small>slot 1</small> | Fast-forward<br><small>while held</small> | Power off<br><small>resume state and memory cards written</small> |

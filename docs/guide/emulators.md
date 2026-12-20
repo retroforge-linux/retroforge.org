@@ -31,27 +31,6 @@ In the tables below, a BIOS is:
 - **Optional** if games run on a built-in replacement without it.
 - **None** if the emulator needs nothing.
 
-## Arqulation
-
-The Arqulation standalone emulators by Magnominus: fast, lightweight frontends built for these handhelds, each around its own core.
-
-| System | Emulator | ROM folder | File types | BIOS in `~/bios` |
-|---|---|---|---|---|
-| Game Boy | arqGBA | `~/roms/gb`{ style="white-space: nowrap" } | `gb` `zip` `7z` | Optional<br>`gb_bios.bin` |
-| Game Boy Color | arqGBA | `~/roms/gbc`{ style="white-space: nowrap" } | `gbc` `gb` `zip` `7z` | Optional<br>`gbc_bios.bin` |
-| Game Boy Advance | arqGBA | `~/roms/gba`{ style="white-space: nowrap" } | `gba` `zip` `7z` | Optional<br>`gba_bios.bin` |
-| NES | arqNES | `~/roms/nes`{ style="white-space: nowrap" } | `nes` `unf` `unif` `zip` `7z` | None |
-| Super Nintendo | arqSNES | `~/roms/snes`{ style="white-space: nowrap" } | `sfc` `smc` `zip` | None |
-| Nintendo 64 | arqN64 | `~/roms/n64`{ style="white-space: nowrap" } | `z64` `n64` `v64` `zip` `7z` | None[^n64] |
-| Mega Drive | arqGEN | `~/roms/md`{ style="white-space: nowrap" } | `md` `gen` `bin` `zip` | None |
-| Mega CD | arqGEN | `~/roms/segacd`{ style="white-space: nowrap" } | `chd` `cue` | **Required**<br>`bios_CD_U.bin`, `bios_CD_E.bin` or `bios_CD_J.bin` |
-
-[^n64]: arqN64 writes its own `arqN64/` cache folder into `~/bios`. Leave it there.
-
-**Game Boy family.** arqGBA has its own open-source BIOS and boot ROMs built in. Nintendo's are used only if you pick them in the emulator's BIOS option.
-
-**Mega CD.** Any one region is enough. The launcher refuses the game when none is present.
-
 ## Microsoft
 
 | System | Emulator | ROM folder | File types | BIOS in `~/bios` |
@@ -64,12 +43,20 @@ The Arqulation standalone emulators by Magnominus: fast, lightweight frontends b
 
 | System | Emulator | ROM folder | File types | BIOS in `~/bios` |
 |---|---|---|---|---|
+| Game Boy | arqGBA | `~/roms/gb`{ style="white-space: nowrap" } | `gb` `zip` `7z` | Optional<br>`gb_bios.bin` |
+| Game Boy Color | arqGBA | `~/roms/gbc`{ style="white-space: nowrap" } | `gbc` `gb` `zip` `7z` | Optional<br>`gbc_bios.bin` |
+| Game Boy Advance | arqGBA | `~/roms/gba`{ style="white-space: nowrap" } | `gba` `zip` `7z` | Optional<br>`gba_bios.bin` |
+| GameCube | Dolphin | `~/roms/gamecube`{ style="white-space: nowrap" } | `iso` `gcm` `gcz` `rvz` `ciso` `wia` | None |
+| NES | arqNES | `~/roms/nes`{ style="white-space: nowrap" } | `nes` `unf` `unif` `zip` `7z` | None |
 | Nintendo DS | DSperate | `~/roms/nds`{ style="white-space: nowrap" } | `nds` `zip` `7z` | Optional<br>`bios9.bin` `bios7.bin` `firmware.bin` |
 | Nintendo 3DS | Azahar | `~/roms/3ds`{ style="white-space: nowrap" } | `3ds` `cci` `cxi` `3dsx` `zcci` `zcxi` `z3dsx` | None |
-| GameCube | Dolphin | `~/roms/gc`{ style="white-space: nowrap" } | `iso` `gcm` `gcz` `rvz` `ciso` `wia` | None |
+| Nintendo 64 | arqN64 | `~/roms/n64`{ style="white-space: nowrap" } | `z64` `n64` `v64` `zip` `7z` | None[^n64] |
+| Super Nintendo | arqSNES | `~/roms/snes`{ style="white-space: nowrap" } | `sfc` `smc` `zip` | None |
+| Switch | Eden | `~/roms/switch`{ style="white-space: nowrap" } | `xci` `nsp` `nca` `nso` `nro` `nsz` `xcz` `nup` | **Required**<br>`switch/keys/prod.keys` |
 | Wii | Dolphin | `~/roms/wii`{ style="white-space: nowrap" } | `iso` `wbfs` `rvz` `gcz` `ciso` `wia` | None |
 | Wii U | Cemu | `~/roms/wiiu`{ style="white-space: nowrap" } | `wua` `wud` `wux` `rpx` | For `.wud` / `.wux` only<br>`keys.txt` |
-| Switch | Eden | `~/roms/switch`{ style="white-space: nowrap" } | `xci` `nsp` `nca` `nso` `nro` `nsz` `xcz` `nup` | **Required**<br>`switch/keys/prod.keys` |
+
+**Game Boy family.** arqGBA has its own open-source BIOS and boot ROMs built in. Nintendo's are used only if you pick them in the emulator's BIOS option.
 
 **Nintendo DS.** Games run on the built-in FreeBIOS without the BIOS files. You need real dumps only to boot the DS menu from Open.
 
@@ -88,12 +75,23 @@ The Arqulation standalone emulators by Magnominus: fast, lightweight frontends b
 
 | System | Emulator | ROM folder | File types | BIOS in `~/bios` |
 |---|---|---|---|---|
+| 32X | arqGEN | `~/roms/sega32x`{ style="white-space: nowrap" } | `32x` `smd` `bin` `md` `zip` `7z` | None |
+| Dreamcast | Flycast | `~/roms/dreamcast`{ style="white-space: nowrap" } | `chd` `gdi` `cdi` `cue` | Optional<br>`dc_boot.bin` |
+| Game Gear | arqGEN | `~/roms/gamegear`{ style="white-space: nowrap" } | `gg` `bin` `zip` `7z` | None |
+| Genesis | arqGEN | `~/roms/genesis`{ style="white-space: nowrap" } | `md` `gen` `bin` `sg` `smd` `zip` `7z` | None |
+| Master System | arqGEN | `~/roms/mastersystem`{ style="white-space: nowrap" } | `sms` `bin` `zip` `7z` | None |
+| Mega CD | arqGEN | `~/roms/megacd`{ style="white-space: nowrap" } | `chd` `cue` `iso` `m3u` | **Required**<br>`bios_CD_U.bin`, `bios_CD_E.bin` or `bios_CD_J.bin` |
+| Mega Drive | arqGEN | `~/roms/megadrive`{ style="white-space: nowrap" } | `md` `gen` `bin` `zip` | None |
 | Saturn | Ymir | `~/roms/saturn`{ style="white-space: nowrap" } | `chd` `cue` `ccd` `mds` `iso` | **Required**<br>a Saturn BIOS (IPL) image |
-| Dreamcast | Flycast | `~/roms/dc`{ style="white-space: nowrap" } | `chd` `gdi` `cdi` `cue` | Optional<br>`dc_boot.bin` |
-
-**Saturn.** Any file name works: Ymir finds the BIOS in `~/bios` by its contents. Without one, Ymir opens its own welcome screen, which says what it is missing. Ymir has no RetroAchievements support.
+| Sega CD | arqGEN | `~/roms/segacd`{ style="white-space: nowrap" } | `chd` `cue` | **Required**<br>`bios_CD_U.bin`, `bios_CD_E.bin` or `bios_CD_J.bin` |
 
 **Dreamcast.** Most games boot on Flycast's built-in BIOS. Naomi BIOS zips go in `~/bios` too.
+
+**Mega Drive and Genesis, Mega CD and Sega CD.** These are the same consoles under their regional names. Each pair has two folders so you can keep your collections apart, and arqGEN plays both. arqGEN goes by the folder, so a `.bin` in `mastersystem`, `gamegear` or `sega32x` is never mistaken for a Mega Drive game.
+
+**Mega CD and Sega CD.** Any one region's BIOS is enough. The launcher refuses the game when none is present.
+
+**Saturn.** Any file name works: Ymir finds the BIOS in `~/bios` by its contents. Without one, Ymir opens its own welcome screen, which says what it is missing. Ymir has no RetroAchievements support.
 
 ## Sony
 

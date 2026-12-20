@@ -29,6 +29,10 @@ description: Frequently asked questions about RetroForge.
 
     Only if you agree. A small anonymous report per boot containing the device, its chip, the RetroForge release and the update channel. It tells the project which devices are in use and how fast an update rolls out. First boot asks, and **Settings › Developer › Usage data** turns it off at any time. Nothing is sent before you have seen that question. All data can be viewed at [RetroForge Insights](https://insights.retroforge.org).
 
+??? question "How do I get back to Android?"
+
+    The power menu has an **Android** option, which restarts the device into Android once. **Bootloader** restarts into OpenABL's menu. From an SD card install you can also power off and remove the card.
+
 ??? question "Can I go back to the SD card after installing to internal storage?"
 
     Yes. Once RetroForge is on internal storage, Linux mode boots it rather than the card. Use OpenABL's **force external** option to boot the card again.

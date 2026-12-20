@@ -40,7 +40,7 @@ Use any image writer that accepts `.img.gz` files, such as [balenaEtcher](https:
 
     If the device already has a Linux system installed internally (ROCKNIX, say), it keeps winning the boot until you tell OpenABL to boot from the card.
 
-To go back to Android, power off, remove the SD card, and power on. Android is untouched.
+To go back to Android, choose **Android** in the power menu, which restarts into Android once. Or power off, remove the SD card, and power on. Android is untouched.
 
 ## Installing to internal storage
 
