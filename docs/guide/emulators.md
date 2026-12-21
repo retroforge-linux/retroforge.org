@@ -35,7 +35,7 @@ In the tables below, a BIOS is:
 
 | System | Emulator | ROM folder | File types | BIOS in `~/bios` |
 |---|---|---|---|---|
-| Xbox | hakuX | `~/roms/xbox`{ style="white-space: nowrap" } | `iso` `xiso` `chd` | None (HLE) |
+| Xbox | hakuX | `~/roms/xbox`{ style="white-space: nowrap" } | `chd` `iso` `xiso` | None (HLE) |
 
 **Xbox.** hakuX needs no BIOS, MCPX ROM or hard-disk image. It takes XISO, full `.iso` (XGD1 to XGD3) and DVD `.chd` only.
 
@@ -43,18 +43,18 @@ In the tables below, a BIOS is:
 
 | System | Emulator | ROM folder | File types | BIOS in `~/bios` |
 |---|---|---|---|---|
-| Game Boy | arqGBA | `~/roms/gb`{ style="white-space: nowrap" } | `gb` `zip` `7z` | Optional<br>`gb_bios.bin` |
-| Game Boy Color | arqGBA | `~/roms/gbc`{ style="white-space: nowrap" } | `gbc` `gb` `zip` `7z` | Optional<br>`gbc_bios.bin` |
-| Game Boy Advance | arqGBA | `~/roms/gba`{ style="white-space: nowrap" } | `gba` `zip` `7z` | Optional<br>`gba_bios.bin` |
-| GameCube | Dolphin | `~/roms/gamecube`{ style="white-space: nowrap" } | `iso` `gcm` `gcz` `rvz` `ciso` `wia` | None |
-| NES | arqNES | `~/roms/nes`{ style="white-space: nowrap" } | `nes` `unf` `unif` `zip` `7z` | None |
-| Nintendo DS | DSperate | `~/roms/nds`{ style="white-space: nowrap" } | `nds` `zip` `7z` | Optional<br>`bios9.bin` `bios7.bin` `firmware.bin` |
-| Nintendo 3DS | Azahar | `~/roms/3ds`{ style="white-space: nowrap" } | `3ds` `cci` `cxi` `3dsx` `zcci` `zcxi` `z3dsx` | None |
-| Nintendo 64 | arqN64 | `~/roms/n64`{ style="white-space: nowrap" } | `z64` `n64` `v64` `zip` `7z` | None[^n64] |
-| Super Nintendo | arqSNES | `~/roms/snes`{ style="white-space: nowrap" } | `sfc` `smc` `zip` | None |
-| Switch | Eden | `~/roms/switch`{ style="white-space: nowrap" } | `xci` `nsp` `nca` `nso` `nro` `nsz` `xcz` `nup` | **Required**<br>`switch/keys/prod.keys` |
-| Wii | Dolphin | `~/roms/wii`{ style="white-space: nowrap" } | `iso` `wbfs` `rvz` `gcz` `ciso` `wia` | None |
-| Wii U | Cemu | `~/roms/wiiu`{ style="white-space: nowrap" } | `wua` `wud` `wux` `rpx` | For `.wud` / `.wux` only<br>`keys.txt` |
+| Game Boy | arqGBA | `~/roms/gb`{ style="white-space: nowrap" } | `7z` `gb` `zip` | Optional<br>`gb_bios.bin` |
+| Game Boy Color | arqGBA | `~/roms/gbc`{ style="white-space: nowrap" } | `7z` `gb` `gbc` `zip` | Optional<br>`gbc_bios.bin` |
+| Game Boy Advance | arqGBA | `~/roms/gba`{ style="white-space: nowrap" } | `7z` `gba` `zip` | Optional<br>`gba_bios.bin` |
+| GameCube | Dolphin | `~/roms/gamecube`{ style="white-space: nowrap" } | `ciso` `dol` `elf` `gcm` `gcz` `iso` `m3u` `rvz` `tgc` `wia` | None |
+| NES | arqNES | `~/roms/nes`{ style="white-space: nowrap" } | `7z` `fds` `nes` `unf` `unif` `zip` | None |
+| Nintendo DS | DSperate | `~/roms/nds`{ style="white-space: nowrap" } | `7z` `cia` `nds` `zip` | Optional<br>`bios9.bin` `bios7.bin` `firmware.bin` |
+| Nintendo 3DS | Azahar | `~/roms/3ds`{ style="white-space: nowrap" } | `3ds` `3dsx` `app` `axf` `cci` `cxi` `elf` `z3dsx` `zcci` `zcxi` | None |
+| Nintendo 64 | arqN64 | `~/roms/n64`{ style="white-space: nowrap" } | `7z` `n64` `ndd` `v64` `z64` `zip` | None[^n64] |
+| Super Nintendo | arqSNES | `~/roms/snes`{ style="white-space: nowrap" } | `7z` `bs` `sfc` `smc` `st` `zip` | None |
+| Switch | Eden | `~/roms/switch`{ style="white-space: nowrap" } | `nca` `nro` `nso` `nsp` `nsz` `nup` `xci` `xcz` | **Required**<br>`switch/keys/prod.keys` |
+| Wii | Dolphin | `~/roms/wii`{ style="white-space: nowrap" } | `ciso` `dol` `elf` `gcz` `iso` `nfs` `rvz` `wad` `wbfs` `wia` | None |
+| Wii U | Cemu | `~/roms/wiiu`{ style="white-space: nowrap" } | `elf` `iso` `rpx` `wua` `wud` `wuhb` `wux` | For `.wud` / `.wux` only<br>`keys.txt` |
 
 **Game Boy family.** arqGBA has its own open-source BIOS and boot ROMs built in. Nintendo's are used only if you pick them in the emulator's BIOS option.
 
@@ -75,15 +75,15 @@ In the tables below, a BIOS is:
 
 | System | Emulator | ROM folder | File types | BIOS in `~/bios` |
 |---|---|---|---|---|
-| 32X | arqGEN | `~/roms/sega32x`{ style="white-space: nowrap" } | `32x` `smd` `bin` `md` `zip` `7z` | None |
-| Dreamcast | Flycast | `~/roms/dreamcast`{ style="white-space: nowrap" } | `chd` `gdi` `cdi` `cue` | Optional<br>`dc_boot.bin` |
-| Game Gear | arqGEN | `~/roms/gamegear`{ style="white-space: nowrap" } | `gg` `bin` `zip` `7z` | None |
-| Genesis | arqGEN | `~/roms/genesis`{ style="white-space: nowrap" } | `md` `gen` `bin` `sg` `smd` `zip` `7z` | None |
-| Master System | arqGEN | `~/roms/mastersystem`{ style="white-space: nowrap" } | `sms` `bin` `zip` `7z` | None |
+| 32X | arqGEN | `~/roms/sega32x`{ style="white-space: nowrap" } | `32x` `7z` `bin` `md` `smd` `zip` | None |
+| Dreamcast | Flycast | `~/roms/dreamcast`{ style="white-space: nowrap" } | `cdi` `chd` `cue` `gdi` | Optional<br>`dc_boot.bin` |
+| Game Gear | arqGEN | `~/roms/gamegear`{ style="white-space: nowrap" } | `7z` `bin` `gg` `zip` | None |
+| Genesis | arqGEN | `~/roms/genesis`{ style="white-space: nowrap" } | `7z` `bin` `gen` `md` `sg` `smd` `zip` | None |
+| Master System | arqGEN | `~/roms/mastersystem`{ style="white-space: nowrap" } | `7z` `bin` `sms` `zip` | None |
 | Mega CD | arqGEN | `~/roms/megacd`{ style="white-space: nowrap" } | `chd` `cue` `iso` `m3u` | **Required**<br>`bios_CD_U.bin`, `bios_CD_E.bin` or `bios_CD_J.bin` |
-| Mega Drive | arqGEN | `~/roms/megadrive`{ style="white-space: nowrap" } | `md` `gen` `bin` `zip` | None |
-| Saturn | Ymir | `~/roms/saturn`{ style="white-space: nowrap" } | `chd` `cue` `ccd` `mds` `iso` | **Required**<br>a Saturn BIOS (IPL) image |
-| Sega CD | arqGEN | `~/roms/segacd`{ style="white-space: nowrap" } | `chd` `cue` | **Required**<br>`bios_CD_U.bin`, `bios_CD_E.bin` or `bios_CD_J.bin` |
+| Mega Drive | arqGEN | `~/roms/megadrive`{ style="white-space: nowrap" } | `7z` `bin` `gen` `md` `smd` `zip` | None |
+| Saturn | Ymir | `~/roms/saturn`{ style="white-space: nowrap" } | `ccd` `chd` `cue` `iso` `mds` | **Required**<br>a Saturn BIOS (IPL) image |
+| Sega CD | arqGEN | `~/roms/segacd`{ style="white-space: nowrap" } | `chd` `cue` `iso` `m3u` | **Required**<br>`bios_CD_U.bin`, `bios_CD_E.bin` or `bios_CD_J.bin` |
 
 **Dreamcast.** Most games boot on Flycast's built-in BIOS. Naomi BIOS zips go in `~/bios` too.
 
@@ -97,9 +97,9 @@ In the tables below, a BIOS is:
 
 | System | Emulator | ROM folder | File types | BIOS in `~/bios` |
 |---|---|---|---|---|
-| PlayStation | DuckStation | `~/roms/psx`{ style="white-space: nowrap" } | `chd` `cue` `pbp` `m3u` `iso` | **Required**<br>a PS1 BIOS image, such as `scph5501.bin` |
-| PlayStation 2 | ARMSX2 | `~/roms/ps2`{ style="white-space: nowrap" } | `chd` `iso` `cso` `zso` `gz` `cue` | **Required**<br>a PS2 BIOS image |
-| PSP | PPSSPP | `~/roms/psp`{ style="white-space: nowrap" } | `iso` `cso` `chd` `pbp` | None (HLE) |
+| PlayStation | DuckStation | `~/roms/psx`{ style="white-space: nowrap" } | `ccd` `chd` `cue` `ecm` `img` `iso` `m3u` `mds` `pbp` `psexe` | **Required**<br>a PS1 BIOS image, such as `scph5501.bin` |
+| PlayStation 2 | ARMSX2 | `~/roms/ps2`{ style="white-space: nowrap" } | `chd` `cso` `cue` `elf` `gz` `img` `iso` `mdf` `zso` | **Required**<br>a PS2 BIOS image |
+| PSP | PPSSPP | `~/roms/psp`{ style="white-space: nowrap" } | `chd` `cso` `elf` `iso` `pbp` | None (HLE) |
 | PlayStation 3 | RPCS3 | `~/roms/ps3`{ style="white-space: nowrap" } | `iso` `psn`, and disc folders | **Required**<br>`PS3UPDAT.PUP` |
 
 **PlayStation and PlayStation 2.** Any file name works. DuckStation and ARMSX2 search `~/bios` and pick a matching image themselves.

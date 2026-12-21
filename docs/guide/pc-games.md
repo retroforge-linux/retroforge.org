@@ -33,9 +33,16 @@ RetroForge is built for emulation, but it plays more than ROMs. PC games and str
 
 **Signing in happens on your phone.** Sign in to Steam, GOG and Epic from **Settings › Stores**. The device shows a QR code that opens the store's own sign-in, so RetroForge never sees your password.
 
+**First launches set themselves up.** A GOG or Epic game's first launch installs what the store's own client would: GOG's runtimes and install scripts, or Epic's prerequisites. A failure there never stops the game.
+
 **Steam without the client.** Steam games install the build Steam itself would pick, and start straight from the library with no Steam client in the background. Steam games update in the background and stop for a game you start. Valve's full client still opens when you need its own interface. A game's **Build** setting switches between its Windows and Linux builds where it has both.
 
-**Controllers.** RetroForge presents your handheld's controls to games as a DualSense Edge, so games show PlayStation button prompts. On boards with a motion sensor, games that support DualSense motion controls can use it. If a Steam or store game works better with an Xbox controller, change it in the game's **Game settings › Controller**.
+**Controllers.** Steam, GOG and Epic games see your handheld's controls as an Xbox 360 pad, which nearly every PC game understands. **Game settings › Controller** sets each game's pad on its own, from the full list (including a DualSense, for games that want PlayStation prompts or motion controls), and works over a running game too. A change in game reaches the game at once, though some games need a restart to notice. The same page holds:
+
+- **Gyro aiming.** On boards with a motion sensor, the gyro can drive the right stick, the left stick or the mouse, always or only while you hold a back button. A tilt mode holds the stick where you point the handheld. It is off by default.
+- **Button remapping** for that game.
+
+The pad goes back to its own type when the game stops. Emulators keep the DualSense Edge.
 
 **Downloads.** **Main menu › Downloads** shows what is installing and waiting, with pause, resume and cancel, Steam's background updates with **Update now** and **Stop**, and what has finished.
 

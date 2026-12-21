@@ -17,6 +17,10 @@ description: Frequently asked questions about RetroForge.
 
     No. One image serves every [supported device](../devices/index.md). It recognises the board it is running on and configures itself.
 
+??? question "Can I move my SD card to another device?"
+
+    Yes. The image is the same for every device. On the new device RetroForge recognises the board and restarts once to pick up its settings, then carries on with your games and saves.
+
 ??? question "Does it run Android apps?"
 
     No. RetroForge is a focused retro emulation system. It has no Android container.
