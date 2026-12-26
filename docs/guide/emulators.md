@@ -121,6 +121,8 @@ PortMaster installs each port as a launch script in `~/roms/ports`. Its own app 
 
 ## Good to know
 
+**Copying files over USB.** Plug the device into a computer and it shows up as a drive holding your home folder, through MTP: Windows Explorer opens it directly, Linux file managers too, and on a Mac use an MTP app such as OpenMTP. When an SD card is in use for ROMs, it shows as a second storage called `sdcard`.
+
 **Copying files over the network.** `roms`, `bios`, `saves` and `states` are shared over Samba, so you can copy games and BIOS files from another computer. A soft factory reset keeps all four.
 
 **ROMs on an SD card.** Once RetroForge is [installed to internal storage](installation.md#installing-to-internal-storage), the free card slot is a second library. Put games in `roms/<system>/` at the root of the card, with the same folder names as `~/roms`. ext4, exFAT and FAT32 cards work, and **Settings › Disks › Format SD Card** prepares one for you. Its games appear a few seconds after the card goes in. A game on both shows twice, the card's copy marked "(SD card)". Ports do not run from a card.
