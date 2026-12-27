@@ -48,7 +48,7 @@ You can install RetroForge from an SD card to internal storage, alongside Androi
 
 - Android stays bootable, but **its user data is erased** (apps, saves and photos) and it starts factory-reset. You choose how much space Android keeps before anything is written.
 - Connect to Wi-Fi first: the installer downloads the latest release from your update channel. Your Wi-Fi networks come across with it.
-- The new install starts with an empty home. Games and saves on the card do not come across.
+- If your SD card's home fits in the space RetroForge gets, the installer offers to copy it across: ROMs, BIOS files, saves, states and settings. Otherwise, or if you choose **Start empty**, the new install starts with an empty home.
 - Nothing is written until you confirm with a random button sequence on screen. Select aborts.
 - When it is done, power off and remove the card. From then on the device boots RetroForge from internal storage, and the free card slot can hold [more ROMs](emulators.md#good-to-know).
 

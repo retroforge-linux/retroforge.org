@@ -29,6 +29,10 @@ description: Frequently asked questions about RetroForge.
 
     Join the network as usual and its login page opens by itself, then closes once the internet works. If you need it again, **Settings › Network** has a **Sign in** button.
 
+??? question "How healthy is my device's internal storage?"
+
+    On devices with UFS storage, **Settings › Disks › UFS Health Check** shows how worn the storage is, any end-of-life warning, and when it was made.
+
 ??? question "Can I change the refresh rate?"
 
     Yes, from the quick bar or **Settings › Display**, which list the rates each screen supports. On dual-screen devices each screen has its own refresh rate and its own brightness slider.

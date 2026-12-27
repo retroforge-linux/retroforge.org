@@ -34,6 +34,10 @@ One image serves every device below. The running system identifies the board and
 - Retroid Pocket 6
 - Retroid Pocket Nova
 
+## Snapdragon G2 Gen 2
+
+- Anbernic RG DDS
+
 ## Dragonwing Q7790
 
 - Retroid Pocket Duo
