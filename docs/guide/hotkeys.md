@@ -7,6 +7,8 @@ description: Hold Guide for save states, fast-forward and quitting, in every emu
 
 Every emulator uses the same hotkey layer: **hold Guide** and the shoulder buttons and Start do emulator things while the game has focus. Let go of Guide and the pad is a plain pad again, so no game ever sees a hotkey by accident.
 
+You don't have to remember them: each emulator's button combos are listed on its page in **Main menu › Apps**, in Help, and briefly when a game starts.
+
 ## The same in every emulator
 
 | Press | Does | |

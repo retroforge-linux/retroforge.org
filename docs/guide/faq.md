@@ -25,6 +25,10 @@ description: Frequently asked questions about RetroForge.
 
     Yes. Put MP3, Ogg Vorbis or WAV files in `~/roms/bgm` (subfolders work, and so does `roms/bgm` on an SD card), then choose **Play in menus** or **Play in games and menus** under **Settings › Audio › Background music**. A random track plays, a little under the system volume. It is off by default.
 
+??? question "Can I turn off the menu sounds?"
+
+    Yes, with the **Menu sounds** switch in **Settings › Audio**.
+
 ??? question "How do I join a hotel or guest Wi-Fi with a login page?"
 
     Join the network as usual and its login page opens by itself, then closes once the internet works. If you need it again, **Settings › Network** has a **Sign in** button.

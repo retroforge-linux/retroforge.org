@@ -119,7 +119,13 @@ In the tables below, a BIOS is:
 
 PortMaster installs each port as a launch script in `~/roms/ports`. Its own app lives in `~/roms/ports/PortMaster`.
 
+## RetroArch
+
+RetroArch is available as an app from **Main menu › Apps**, for anything the emulators above do not cover. It runs no system in the library and comes with no cores: download the cores you want in RetroArch itself (**Online Updater › Core Downloader**) and load games from its own menus. Its file browser starts in `~/roms` and it reads BIOS files from `~/bios`, but it keeps its saves and states in its own `~/.config/retroarch` folder, so it never overwrites a save from the emulator a system normally uses.
+
 ## Good to know
+
+**Disc games in their own folder.** For disc-based systems (PlayStation, PlayStation 2, Saturn, Mega CD, Sega CD, Dreamcast, GameCube, Wii and Xbox) a game can sit in a subfolder of its own, such as `~/roms/dreamcast/Crazy Taxi (USA)/Crazy Taxi (USA).cue` with its tracks, and still shows as one card. One level of subfolders is read.
 
 **Copying files over USB.** Plug the device into a computer and it shows up as a drive holding your home folder, through MTP: Windows Explorer opens it directly, Linux file managers too, and on a Mac use an MTP app such as OpenMTP. When an SD card is in use for ROMs, it shows as a second storage called `sdcard`.
 
