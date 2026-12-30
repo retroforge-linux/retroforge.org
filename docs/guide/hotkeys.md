@@ -68,6 +68,7 @@ Where an emulator differs from the usual layout, the table says how.
 | **Cemu**<br><small>Wii U</small> | — | — | Fast-forward<br><small>toggle, on release</small> | Exit<br><small>on release</small> |
 | **Eden**<br><small>Switch</small> | —<br><small>no save states</small> | —<br><small>no save states</small> | Turbo<br><small>toggle</small> | Exit |
 | **hakuX**<br><small>Xbox</small> | Load quick state | Save quick state | —<br><small>no fast-forward</small> | Quit<br><small>hard disk synced</small> |
+| **RetroArch**<br><small>any core you download</small> | Load state<br><small>current slot</small> | Save state<br><small>current slot</small> | Fast-forward<br><small>while held</small> | Quit<br><small>press twice</small> |
 | **PortMaster**<br><small>Ports</small> | — | — | — | — |
 
 PortMaster has no hotkey layer: each port uses the plain pad and its own controls.
@@ -76,7 +77,9 @@ PortMaster has no hotkey layer: each port uses the plain pad and its own control
 
 | Emulator | Press | Does |
 |---|---|---|
-| arqGBA · arqNES · arqSNES · arqN64 · arqGEN | ++"Guide"+"Select"++ | The emulator's own menu |
+| arqGBA · arqNES · arqSNES · arqN64 · arqGEN · ARMSX2 · DuckStation · Flycast · PPSSPP · RetroArch | ++"Guide"+"Select"++ | The emulator's own menu |
+| RPCS3 | ++"Guide"+"Select"++ | The PS3 home menu |
+| DSperate | ++"Guide"+"Select"++ | Pause menu |
 | PlayStation Remote Play | ++"Guide"+"Y"++ | The console's PS button |
 
 ### Extras for the dual-screen emulators
@@ -92,7 +95,9 @@ PortMaster has no hotkey layer: each port uses the plain pad and its own control
 
 ## Good to know
 
-**The emulator's own menu.** In DuckStation, ARMSX2, PPSSPP and Flycast, ++"Select"+"Start"++ still opens the emulator's own menu, with no Guide involved. The Arqulation emulators open theirs on ++"Guide"+"Select"++, so a game's own Select + Start stays the game's. DSperate's pause menu is on ++"Guide"+"Select"++ too.
+**The emulator's own menu.** ++"Guide"+"Select"++ opens the emulator's own menu wherever it has one, the same in every emulator listed above. Azahar, Cemu, Dolphin, Eden, hakuX and Ymir have no menu to open this way.
+
+**Your device's own buttons.** On-screen prompts show your handheld's own menu buttons. On handhelds with a Back menu button, it opens the quick bar in games.
 
 **Button letters.** These tables name the buttons by their Xbox position: A is the bottom face button, X the left one. On devices with Nintendo-style printed letters, such as the AYN Thor and Odin 2, RetroForge's on-screen button prompts follow the letters printed on your device.
 

@@ -44,11 +44,20 @@ RetroForge is built for emulation, but it plays more than ROMs. PC games and str
 
 The pad goes back to its own type when the game stops. Emulators keep the DualSense Edge.
 
+**Graphics & compatibility.** Each PC game's settings page has options that are off by default:
+
+- **Upscaler:** runs Qualcomm's SGSR 2 in place of the game's own FSR, DLSS or XeSS.
+- **Multithreaded PhysX:** spreads a Windows game's 32-bit PhysX effects across several CPU cores. It comes on by itself for games known to need it, such as Batman: Arkham Asylum.
+
+The **Upscaling** setting for the whole screen also offers Qualcomm's SGSR, beside the display's own scaling and FSR.
+
+**Typing in games.** When a Steam game asks for a keyboard, RetroForge's on-screen keyboard opens, with a box showing what you type.
+
 **Downloads.** **Main menu › Downloads** shows what is installing and waiting, with pause, resume and cancel, Steam's background updates with **Update now** and **Stop**, and what has finished.
 
 !!! note "Not every PC game runs"
 
-    These are x86 games running on an Arm handheld. Many run well, some need a per-game fix, and games with anti-cheat that only supports x86 generally do not start.
+    These are x86 games running on an Arm handheld. Many run well, some need a per-game fix, and games with anti-cheat that only supports x86 generally do not start. A Steam game with VAC, Easy Anti-Cheat or BattlEye warns you before its first start that your account could be banned, and starts only once you agree.
 
 ## Streaming
 

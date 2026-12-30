@@ -121,7 +121,14 @@ PortMaster installs each port as a launch script in `~/roms/ports`. Its own app 
 
 ## RetroArch
 
-RetroArch is available as an app from **Main menu › Apps**, for anything the emulators above do not cover. It runs no system in the library and comes with no cores: download the cores you want in RetroArch itself (**Online Updater › Core Downloader**) and load games from its own menus. Its file browser starts in `~/roms` and it reads BIOS files from `~/bios`, but it keeps its saves and states in its own `~/.config/retroarch` folder, so it never overwrites a save from the emulator a system normally uses.
+RetroArch is available as an app from **Main menu › Apps**, for anything the emulators above do not cover. Once installed it also has a card in **Library › Apps**. It comes with no cores: download the cores you want in RetroArch itself (**Online Updater › Core Downloader**).
+
+You can then run games from the library with a core you downloaded, instead of the system's own emulator:
+
+- **One game:** **Game settings › Emulator › Run with**.
+- **A whole system:** the Systems list on RetroArch's page in **Main menu › Apps**.
+
+A core shows up for every system its RetroArch info file lists. If a game's own emulator is not installed, the game offers to install it. Its file browser starts in `~/roms` and it reads BIOS files from `~/bios`, but it keeps its saves and states in its own `~/.config/retroarch` folder, so it never overwrites a save from the emulator a system normally uses.
 
 ## Good to know
 
