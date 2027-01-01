@@ -13,7 +13,7 @@ description: Where to talk about RetroForge and follow its development.
 
     Chat with the developers and other users, ask questions and hear about releases first.
 
-    [:octicons-arrow-right-24: Join the server](https://discord.gg/ZfgXY3W2F9)
+    [:octicons-arrow-right-24: Join the server](https://discord.gg/K4SQ6jz82r)
 
 -   :fontawesome-brands-github:{ .lg .middle } __GitHub__
 

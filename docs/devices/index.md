@@ -71,4 +71,4 @@ One image serves every device below. The running system identifies the board and
 
 ## Is my device missing?
 
-RetroForge supports Qualcomm Snapdragon handhelds only. If yours is one and it is not listed, ask on [Discord](https://discord.gg/ZfgXY3W2F9), or see [Adding a board](../developers/adding-a-board.md) if you want to bring it up yourself.
+RetroForge supports Qualcomm Snapdragon handhelds only. If yours is one and it is not listed, ask on [Discord](https://discord.gg/K4SQ6jz82r), or see [Adding a board](../developers/adding-a-board.md) if you want to bring it up yourself.

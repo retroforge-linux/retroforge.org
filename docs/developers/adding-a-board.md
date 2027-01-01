@@ -13,4 +13,4 @@ A new board takes three pieces of data:
 
 An unmatched board falls through to `defaults.conf` and still boots, so you can bring a device up step by step.
 
-Come and say hello on [Discord](https://discord.gg/ZfgXY3W2F9) before you start: someone may already be working on your device.
+Come and say hello on [Discord](https://discord.gg/K4SQ6jz82r) before you start: someone may already be working on your device.
