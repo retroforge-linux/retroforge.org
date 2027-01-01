@@ -53,7 +53,7 @@ The **Upscaling** setting for the whole screen also offers Qualcomm's SGSR, besi
 
 **Typing in games.** When a Steam game asks for a keyboard, RetroForge's on-screen keyboard opens, with a box showing what you type.
 
-**Downloads.** **Main menu › Downloads** shows what is installing and waiting, with pause, resume and cancel, Steam's background updates with **Update now** and **Stop**, and what has finished.
+**Downloads.** **Main menu › Downloads** shows what is installing and waiting, with pause, resume and cancel, Steam's background updates with **Update now** and **Stop**, and what has finished. A Steam, GOG or Epic game that will not fit is refused before anything downloads, with how much space it needs and how much is free, and Finished keeps the reason.
 
 !!! note "Not every PC game runs"
 
