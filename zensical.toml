@@ -12,6 +12,7 @@ edit_uri = "edit/master/docs/"
 nav = [
   { "Home" = "index.md" },
   { "Download" = "https://github.com/retroforge-linux/os-build/releases/latest" },
+  { "Preview" = "preview.md" },
   { "Guide" = [
     "guide/index.md",
     "guide/requirements.md",
@@ -33,6 +34,10 @@ nav = [
 ]
 
 extra_css = ["stylesheets/extra.css"]
+
+# Zensical's built-in GLightbox: only images marked { .on-glb } open in it.
+[project.plugins.glightbox]
+manual = true
 
 [project.theme]
 language = "en"

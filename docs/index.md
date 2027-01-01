@@ -20,6 +20,10 @@ hide:
 
 </div>
 
+<div class="rf-screenshot">
+  <img src="assets/screenshots/screenshot.png" alt="The RetroForge home screen with recently played games" class="on-glb">
+</div>
+
 <div class="grid cards" markdown>
 
 -   :lucide-gamepad-2:{ .lg .middle } __Console-like from power on__
