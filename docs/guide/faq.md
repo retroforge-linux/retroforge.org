@@ -11,7 +11,7 @@ description: Frequently asked questions about RetroForge.
 
 ??? question "Do I need OpenABL?"
 
-    Yes. The stock bootloader on these handhelds will not start RetroForge. See [What you need](requirements.md).
+    Yes, on most devices, on a stock handheld: its Android bootloader will not start RetroForge. A device already running another UEFI compatible bootloader, such as Retroid or AYN devices, boots RetroForge without OpenABL. See [What you need](requirements.md).
 
 ??? question "Is there a different image for each device?"
 

@@ -19,6 +19,10 @@ Your device must already be running [OpenABL](https://github.com/OpenHandheldCol
 
 RetroForge does not ship a bootloader. On a stock Android bootloader, a RetroForge SD card simply does nothing.
 
+!!! info "Bootloader other than OpenABL"
+
+    A device whose bootloader is another UEFI compatible bootloader, such as Retroid or AYN devices, can boot RetroForge too. The card carries its own small loader, which picks your device's device tree by itself. If it cannot tell which device it is on, it asks: volume or arrow keys move, Power or Enter picks. Hold a volume key at boot to be asked again.
+
 !!! danger "Flash OpenABL carefully"
 
     OpenABL replaces your device's `abl` partition, and a wrong or damaged image can stop the device from starting. Follow the [OpenABL installation guide](https://github.com/OpenHandheldCollective/OpenABL/wiki/Installation) exactly, use the image for your chipset, and keep your device's stock firmware so you can restore it.

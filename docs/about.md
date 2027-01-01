@@ -31,6 +31,6 @@ RetroForge stands on the work of others.
 
 ## Licence
 
-RetroForge's own code is **GPL-2.0-or-later**. Third-party material keeps its own licence: kernel patches are GPL-2.0-only, and each package patch carries the licence of the project it patches.
+RetroForge's own code is **GPL-2.0-or-later**. Third-party material keeps its own licence: kernel patches are GPL-2.0-only, the boot loader for boards without OpenABL is GPL-3.0-or-later because it compiles in OpenABL's code, and each package patch carries the licence of the project it patches.
 
 Proprietary Qualcomm firmware is never committed to RetroForge's source. It is fetched from pinned, checksummed sources at build time.

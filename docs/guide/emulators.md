@@ -7,7 +7,7 @@ description: Which emulator runs each system, where its games go, and which BIOS
 
 Which emulator runs each system, where to put its games, and which BIOS or firmware files it needs.
 
-Emulators are installed on demand from **Main menu › Apps**. Each one is downloaded, checked, and kept in your home, so it can be updated or rolled back on its own without a system update. When an installed emulator or app has a newer version, RetroForge tells you with a notification, never during a game, and the Apps page shows **Update** for it. Deleting an emulator asks step by step whether to remove the emulator, its settings and its data, and **Left over** lists files from emulators you have deleted or that have left the catalogue, so you can clean them up.
+Emulators are installed on demand from **Main menu › Apps**. Each one is downloaded, checked, and kept in your home, so it can be updated or rolled back on its own without a system update. When an installed emulator or app has a newer version, RetroForge tells you with a notification, never during a game, and the **Updates** page at the top of Apps lists what has a newer version, with **Check**, each app's **Update** and **Update all**. Deleting an emulator asks step by step whether to remove the emulator, its settings and its data, and **Left over** lists files from emulators you have deleted or that have left the catalogue, so you can clean them up.
 
 <div class="grid cards" markdown>
 

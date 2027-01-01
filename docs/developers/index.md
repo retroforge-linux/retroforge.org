@@ -16,6 +16,8 @@ RetroForge is an immutable, A/B-updatable aarch64 Linux distribution for Qualcom
 
 There is no second-stage bootloader. OpenABL reads Boot Loader Specification entries directly: one entry per slot, on that slot's own boot partition. The ESP's `loader.conf` names the primary slot, each entry counts three tries before OpenABL falls back to the other slot, and OpenABL loads the DTB of its **Device model** setting.
 
+Devices whose bootloader is not OpenABL (stock) start RetroForge's own loader, [blsboot](https://github.com/retroforge-linux/blsboot), from `\EFI\BOOT\BOOTAA64.EFI` on the ESP. It reads the same entries, counts the same tries and picks the board's DTB by its model, asking when it cannot tell. Under OpenABL 1.4, which starts that file first, the loader follows OpenABL's Device model and asks nothing.
+
 ```mermaid
 flowchart LR
   XBL[XBL] --> ABL[OpenABL]
